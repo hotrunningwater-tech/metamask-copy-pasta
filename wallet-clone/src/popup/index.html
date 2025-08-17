@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="theme-dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Wallet Clone</title>
+    <link rel="stylesheet" href="../ui/common.css">
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <div id="app-root">
+      <div id="app" class="app">
+        <div class="topbar" role="banner">
+          <div class="header-left">
+            <div id="account-chip" class="chip focus-ring" role="button" tabindex="0" aria-haspopup="menu" aria-expanded="false" aria-controls="account-menu">
+              <div class="dot" aria-hidden="true"></div>
+              <div id="account-chip-label">—</div>
+            </div>
+            <button id="copy-address" class="btn ghost focus-ring" aria-label="Copy address">Copy</button>
+          </div>
+          <div class="header-right">
+            <div id="network-chip" class="chip focus-ring" role="button" tabindex="0" aria-haspopup="menu" aria-expanded="false" aria-controls="network-menu">
+              <div id="network-chip-label">—</div>
+            </div>
+            <div id="account-menu" class="menu" role="menu" aria-label="Accounts"></div>
+            <div id="network-menu" class="menu" role="menu" aria-label="Networks"></div>
+          </div>
+        </div>
+
+        <div class="nav" role="tablist" aria-label="Sections">
+          <button id="tab-home" role="tab" aria-selected="true" aria-controls="section-home">Home</button>
+          <button id="tab-activity" role="tab" aria-selected="false" aria-controls="section-activity">Activity</button>
+          <button id="tab-settings" role="tab" aria-selected="false" aria-controls="section-settings">Settings</button>
+        </div>
+
+        <main class="main">
+          <section id="section-home" class="section" role="tabpanel" aria-hidden="false" aria-labelledby="tab-home"></section>
+          <section id="section-activity" class="section" role="tabpanel" aria-hidden="true" aria-labelledby="tab-activity"></section>
+          <section id="section-settings" class="section" role="tabpanel" aria-hidden="true" aria-labelledby="tab-settings"></section>
+        </main>
+
+        <div class="nav" aria-hidden="true">
+          <!-- spacer footer line for visual balance -->
+        </div>
+
+        <div id="toast" aria-live="polite"></div>
+
+        <div id="modal-backdrop" class="modal-backdrop" aria-hidden="true">
+          <div id="modal-root"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../arch.js" defer></script>
+    <script src="../adapters/storage.chrome.js" defer></script>
+    <script src="../adapters/chain.fake.js" defer></script>
+    <script src="popup.js" defer></script>
+  </body>
+  </html>
+
+

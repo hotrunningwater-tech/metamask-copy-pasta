@@ -1,0 +1,17 @@
+@import url("../ui/common.css");
+
+/* Layout shell for popup */
+html, body { width: 380px; min-height: 560px; height: auto; overflow-x: hidden; overflow-y: auto; }
+#app-root { display: grid; place-items: center; min-height: 100%; }
+#app { position: relative; }
+
+.header-left { display: flex; align-items: center; gap: 8px; }
+
+.header-right { position: relative; }
+
+
+
+.section { display: none; }
+.section[aria-hidden="false"] { display: block; }
+
+

@@ -1,0 +1,39 @@
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="send-title">
+  <header id="send-title">Send</header>
+
+  <form id="send-step1" data-step="1">
+    <div class="row">
+      <label class="visually-hidden" for="send-to">To address</label>
+      <input id="send-to" class="input" name="to" placeholder="To (0x...)" required pattern="0x[a-fA-F0-9]{6,}" />
+    </div>
+    <div class="row">
+      <label class="visually-hidden" for="send-amt">Amount</label>
+      <input id="send-amt" class="input" name="amount" placeholder="Amount (FAKE)" required inputmode="decimal" />
+    </div>
+    <footer>
+      <button type="button" class="btn ghost" data-action="close">Cancel</button>
+      <button type="submit" class="btn primary">Review</button>
+    </footer>
+  </form>
+
+  <div id="send-step2" data-step="2" style="display:none;">
+    <div class="row"><div>From</div><div id="rev-from">—</div></div>
+    <div class="row"><div>To</div><div id="rev-to">—</div></div>
+    <div class="row"><div>Amount</div><div id="rev-amt">—</div></div>
+    <footer>
+      <button type="button" class="btn ghost" data-action="back">Back</button>
+      <button type="button" class="btn danger" data-action="reject">Reject</button>
+      <button type="button" class="btn primary" data-action="confirm">Confirm</button>
+    </footer>
+  </div>
+
+  <div id="send-step3" data-step="3" style="display:none;">
+    <div id="send-result" class="row"><div>Status</div><div>—</div></div>
+    <div class="row"><div>Tx Hash</div><div id="send-hash">—</div></div>
+    <footer>
+      <button type="button" class="btn primary" data-action="done">Done</button>
+    </footer>
+  </div>
+</div>
+
+
